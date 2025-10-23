@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adi-Store - Adidas Shirts</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Adi-Store</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html"><i class="bi bi-house-door-fill me-2"></i>Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-box-seam-fill me-2"></i>Products
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="products.html">All Products</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="Category1.html">Adidas Shirts</a></li>
+                            <li><a class="dropdown-item" href="Category2.html">Adidas Shoes</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html"><i class="bi bi-info-circle-fill me-2"></i>About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html"><i class="bi bi-envelope-fill me-2"></i>Contact</a></li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="cart.html"><i class="bi bi-cart-fill me-2"></i>Cart</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html"><i class="bi bi-box-arrow-in-right me-2"></i>Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="register.html"><i class="bi bi-person-plus-fill me-2"></i>Register</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h1 class="text-center mb-4">Adidas Shirts</h1>
+        <div class="row"> 
+            <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                    <img src="images/HF3927_01_laydown.avif" class="card-img-top" alt="Adidas Shirt">
+                    <div class="card-body">
+                        <h5 class="card-title">Tiro 23 Training Jersey</h5>
+                        <p class="card-text"><strong>$45.00</strong></p>
+                        <button class="btn btn-primary" onclick="addToCart('Tiro 23 Training Jersey', 45.00)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                    <img src="images/Adicolor_Classics_3-Stripes_Tee_Red_IA4852_01_laydown.avif" class="card-img-top" alt="Adidas Classic Tee">
+                    <div class="card-body">
+                        <h5 class="card-title">Adicolor Classics Tee</h5>
+                        <p class="card-text"><strong>$35.00</strong></p>
+                        <button class="btn btn-primary" onclick="addToCart('Adicolor Classics Tee', 35.00)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                    <img src="images/54300291_xxl.avif" class="card-img-top" alt="Running Tee">
+                    <div class="card-body">
+                        <h5 class="card-title">Mens Cotton 3-Stripes Polo Shirt</h5>
+                        <p class="card-text"><strong>$40.00</strong></p>
+                        <button class="btn btn-primary" onclick="addToCart('Mens Cotton 3-Stripes Polo Shirt', 40.00)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+             
+            <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                    <img src="images/Essentials_3-Stripes_Cotton_Tee_Black_IC9135_01_laydown.avif" class="card-img-top" alt="Essentials Tee">
+                    <div class="card-body">
+                        <h5 class="card-title">Essentials 3-Stripes Tee</h5>
+                        <p class="card-text"><strong>$30.00</strong></p>
+                        <button class="btn btn-primary" onclick="addToCart('Essentials 3-Stripes Tee', 30.00)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                    <img src="images/44184415_xxl.avif" class="card-img-top" alt="Terrex Multi Tee">
+                    <div class="card-body">
+                        <h5 class="card-title">Terrex Multi T-Shirt</h5>
+                        <p class="card-text"><strong>$50.00</strong></p>
+                        <button class="btn btn-primary" onclick="addToCart('Terrex Multi T-Shirt', 50.00)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="card product-card">
+                    <img src="images/adidas_Adventure_Chameleon_Tee_Black_H09079_01_laydown.avif" class="card-img-top" alt="Adventure Graphic Tee">
+                    <div class="card-body">
+                        <h5 class="card-title">Adventure Graphic Tee</h5>
+                        <p class="card-text"><strong>$38.00</strong></p>
+                        <button class="btn btn-primary" onclick="addToCart('Adventure Graphic Tee', 38.00)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-4 bg-dark text-light mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4"><h5>Adi-Store</h5><p>Your one-stop shop for Adidas shoes and apparel.</p></div>
+                <div class="col-md-4"><h5>Quick Links</h5><ul class="list-unstyled"><li><a href="index.html" class="text-light footer-link">Home</a></li><li><a href="products.html" class="text-light footer-link">Products</a></li><li><a href="about.html" class="text-light footer-link">About</a></li><li><a href="contact.html" class="text-light footer-link">Contact</a></li></ul></div>
+                <div class="col-md-4"><h5>Contact Info</h5><address><strong>Adi-Store Inc.</strong><br>Bonifacio Street<br>Baguio City <br>Email: info@Adistore.com<br>Phone: 09596377342</address></div>
+            </div>
+            <div class="text-center mt-3"><p>&copy; 2025 Adi-Store. All rights reserved.</p></div>
+        </div>
+        <section>
+            <h2 class="text-center">Gallery</h2>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 mb-3 d-flex justify-content-center"><iframe width="100%" height="315" src="https://www.youtube.com/embed/DF0zsYG2nak?si=JuNlT8Ykt_s3wQB3" title="YouTube player" frameborder="0" allowfullscreen></iframe></div>
+                    <div class="col-md-6 mb-3 d-flex justify-content-center"><iframe width="100%" height="315" src="https://www.youtube.com/embed/q_7I5ilVax4?si=GhihOxXTfJVEQtX2" title="YouTube player" frameborder="0" allowfullscreen></iframe></div>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+    <script>
+    function addToCart(name, price) {
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        let found = cart.find(item => item.name === name);
+        if (found) {
+            found.quantity += 1;
+        } else {
+            cart.push({ name, price, quantity: 1 });
+        }
+        localStorage.setItem('cart', JSON.stringify(cart));
+        alert('Added to cart!');
+        // Optionally, redirect to cart page:
+        // window.location.href = "cart.html";
+    }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
